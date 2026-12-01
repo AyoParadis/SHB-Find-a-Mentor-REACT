@@ -1,13 +1,15 @@
 import React from "react";
 import "../scss/components/card.scss";
 import "tachyons";
-import Fragment from "react";
 
-import { library } from "@fortawesome/fontawesome-svg-core";
-import { fab } from "@fortawesome/free-brands-svg-icons";
+import {
+  faFacebook,
+  faFacebookMessenger,
+  faInstagram,
+  faLinkedin,
+  faTwitter,
+} from "@fortawesome/free-brands-svg-icons";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-
-library.add(fab);
 
 const Card = ({
   image,
@@ -57,7 +59,7 @@ const Card = ({
                 <li>
                   <a href={linkedin} target="_blank" rel="noreferrer">
                     <span>
-                      <FontAwesomeIcon icon={["fab", "linkedin"]} />
+                      <FontAwesomeIcon icon={faLinkedin} />
                     </span>
                   </a>
                 </li>
@@ -66,7 +68,7 @@ const Card = ({
                 <li>
                   <a href={instagram} target="_blank" rel="noreferrer">
                     <span>
-                      <FontAwesomeIcon icon={["fab", "instagram"]} />
+                      <FontAwesomeIcon icon={faInstagram} />
                     </span>
                   </a>
                 </li>
@@ -75,7 +77,7 @@ const Card = ({
                 <li>
                   <a href={twitter} target="_blank" rel="noreferrer">
                     <span>
-                      <FontAwesomeIcon icon={["fab", "twitter"]} />
+                      <FontAwesomeIcon icon={faTwitter} />
                     </span>
                   </a>
                 </li>
@@ -84,7 +86,7 @@ const Card = ({
                 <li>
                   <a href={facebook} target="_blank" rel="noreferrer">
                     <span>
-                      <FontAwesomeIcon icon={["fab", "facebook"]} />
+                      <FontAwesomeIcon icon={faFacebook} />
                     </span>
                   </a>
                 </li>
@@ -93,7 +95,7 @@ const Card = ({
                 <li>
                   <a href={messenger} target="_blank" rel="noreferrer">
                     <span>
-                      <FontAwesomeIcon icon={["fab", "facebook-messenger"]} />
+                      <FontAwesomeIcon icon={faFacebookMessenger} />
                     </span>
                   </a>
                 </li>)}
